@@ -1,0 +1,8 @@
+{
+  "name": "EduTrack - Student Performance Tracker",
+  "description": "A comprehensive assessment platform for educators to track student progress using TP1-TP6 mastery levels, DSKP integration, and evidence-based reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
